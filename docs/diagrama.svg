@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+    <marker id="setaErro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b33"/>
+    </marker>
+  </defs>
+  <rect width="760" height="460" fill="#fff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="18" font-weight="bold">AFD - número binário divisível por 3</text>
+
+  <line x1="20" y1="170" x2="62" y2="170" stroke="#222" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="18" y="160" font-size="12">início</text>
+
+  <line x1="122" y1="170" x2="238" y2="170" stroke="#222" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="180" y="162" text-anchor="middle" font-size="16">0</text>
+
+  <path d="M 105 195 Q 280 320 440 196" fill="none" stroke="#222" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="185" y="243" text-anchor="middle" font-size="16">1</text>
+
+  <path d="M 255 145 C 235 85, 305 85, 285 145" fill="none" stroke="#222" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="270" y="92" text-anchor="middle" font-size="16">0</text>
+
+  <path d="M 298 155 Q 370 115 442 155" fill="none" stroke="#222" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="370" y="125" text-anchor="middle" font-size="16">1</text>
+
+  <path d="M 442 185 Q 370 225 298 185" fill="none" stroke="#222" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="370" y="228" text-anchor="middle" font-size="16">1</text>
+
+  <path d="M 488 155 Q 560 115 632 155" fill="none" stroke="#222" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="560" y="125" text-anchor="middle" font-size="16">0</text>
+
+  <path d="M 632 185 Q 560 225 488 185" fill="none" stroke="#222" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="560" y="228" text-anchor="middle" font-size="16">0</text>
+
+  <path d="M 635 145 C 615 85, 685 85, 665 145" fill="none" stroke="#222" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="650" y="92" text-anchor="middle" font-size="16">1</text>
+
+  <path d="M 92 197 Q 150 380 335 395" fill="none" stroke="#b33" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#setaErro)"/>
+  <line x1="275" y1="198" x2="345" y2="372" stroke="#b33" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#setaErro)"/>
+  <line x1="460" y1="198" x2="398" y2="372" stroke="#b33" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#setaErro)"/>
+  <path d="M 655 197 Q 620 380 405 395" fill="none" stroke="#b33" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#setaErro)"/>
+  <text x="500" y="330" font-size="13" fill="#b33">símbolo fora de {0, 1}</text>
+
+  <path d="M 395 418 C 440 450, 440 380, 400 385" fill="none" stroke="#b33" stroke-width="1.5" marker-end="url(#setaErro)"/>
+  <text x="448" y="425" font-size="13" fill="#b33">qualquer símbolo</text>
+
+  <circle cx="92" cy="170" r="28" fill="#eef3ff" stroke="#222" stroke-width="2"/>
+  <text x="92" y="176" text-anchor="middle" font-size="17">q0</text>
+
+  <circle cx="270" cy="170" r="28" fill="#e6f7ec" stroke="#222" stroke-width="2"/>
+  <circle cx="270" cy="170" r="23" fill="none" stroke="#222" stroke-width="2"/>
+  <text x="270" y="176" text-anchor="middle" font-size="17">q1</text>
+
+  <circle cx="465" cy="170" r="28" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="465" y="176" text-anchor="middle" font-size="17">q2</text>
+
+  <circle cx="655" cy="170" r="28" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="655" y="176" text-anchor="middle" font-size="17">q3</text>
+
+  <circle cx="370" cy="395" r="30" fill="#fdecec" stroke="#b33" stroke-width="2"/>
+  <text x="370" y="401" text-anchor="middle" font-size="15">qerro</text>
+
+  <text x="92" y="128" text-anchor="middle" font-size="12" fill="#555">nada lido</text>
+  <text x="270" y="216" text-anchor="middle" font-size="12" fill="#555"></text>
+  <text x="225" y="138" text-anchor="end" font-size="12" fill="#1a7a3e">resto 0</text>
+  <text x="465" y="110" text-anchor="middle" font-size="12" fill="#555">resto 1</text>
+  <text x="710" y="176" text-anchor="start" font-size="12" fill="#555">resto 2</text>
+</svg>
